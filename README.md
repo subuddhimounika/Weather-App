@@ -6,11 +6,17 @@ It allows users to search for any city worldwide and view the current weather co
 🚀 Features:
 
 🌍 Search weather by city name.
+
 📡 Fetches live weather data using the Open-Meteo API.
+
 🌡️ Displays current temperature, weather condition, and wind speed.
+
 📅 Shows a 7-day forecast with icons, min/max temperature, and descriptions.
+
 🎨 Dynamic background themes (Sunny, Cloudy, Rainy, Snowy, Thunder, Fog) based on current conditions.
+
 📱 Fully responsive UI (works on desktop, tablet, and mobile).
+
 ⬅️➡️ Forecast navigation buttons for easy scrolling.
 
 🛠️ Tech Stack
