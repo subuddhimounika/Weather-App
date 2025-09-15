@@ -22,11 +22,15 @@ It allows users to search for any city worldwide and view the current weather co
 🛠️ Tech Stack
 
 Frontend: React.js, CSS
+
 API: Open-Meteo API
+
 Styling: Custom CSS with responsive design
 
 📡 API Usage
 
 The app uses two API endpoints:
+
 Geocoding API – to fetch latitude & longitude by city name.
+
 Weather Forecast API – to fetch current and forecast weather data.
